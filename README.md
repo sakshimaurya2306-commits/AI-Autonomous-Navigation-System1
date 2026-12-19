@@ -1,4 +1,4 @@
-# 🚗 AI-Based Autonomous Navigation System
+#  AI-Based Autonomous Navigation System
 
 ## 📌 Overview
 
@@ -8,7 +8,7 @@ The system is built in a virtual grid environment and demonstrates how intellige
 
 ---
 
-## 🎯 Problem Statement
+## Problem Statement
 
 Autonomous systems must efficiently navigate from a starting point to a destination while avoiding obstacles. This project demonstrates how path planning algorithms can solve this problem in a simulated environment.
 
@@ -17,19 +17,19 @@ Autonomous systems must efficiently navigate from a starting point to a destinat
 
 
 
-## 🚀 Features
+##  Features
 
-- 🧠 A* Path Planning Algorithm
-- 🚧 Obstacle Avoidance
-- 🗺️ Grid-Based Environment
-- 🟢 Step-by-Step Path Visualization (Planning Phase)
-- 🤖 Robot Movement Animation (Execution Phase)
-- 🔵 Start & 🔴 End Point Visualization
-- ⚡ Real-time Simulation using Pygame
+-  A* Path Planning Algorithm
+-  Obstacle Avoidance
+-  Grid-Based Environment
+-  Step-by-Step Path Visualization (Planning Phase)
+-  Robot Movement Animation (Execution Phase)
+-  Start & 🔴 End Point Visualization
+-  Real-time Simulation using Pygame
 
 
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 * Python
 * NumPy
@@ -37,7 +37,7 @@ Autonomous systems must efficiently navigate from a starting point to a destinat
 
 
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 AI-Autonomous-Navigation-System/
@@ -57,13 +57,13 @@ AI-Autonomous-Navigation-System/
 ├── requirements.txt
 ```
 
-## 🧠 System Workflow
+##  System Workflow
 
-1. 🧱 A grid environment is created with random obstacles  
-2. 🔵 Start and 🔴 End points are defined  
-3. 🧠 A* algorithm calculates the shortest path  
-4. 🟢 Path is visualized step-by-step (Planning Phase)  
-5. 🤖 Robot follows the path (Execution Phase)
+1.  A grid environment is created with random obstacles  
+2.  Start and 🔴 End points are defined  
+3.  A* algorithm calculates the shortest path  
+4.  Path is visualized step-by-step (Planning Phase)  
+5.  Robot follows the path (Execution Phase)
 
    ## ▶️ How to Run
 
@@ -81,9 +81,9 @@ python src/main.py
 🖱️ How to Use
 Run the project
 The system will:
-Calculate shortest path 🧠
+Calculate shortest path 
 Show path (Green)
-Animate robot movement 🤖
+Animate robot movement 
 
 
 
@@ -94,21 +94,21 @@ Animate robot movement 🤖
 
 ## 📸 Output
 
-### 🧱 Grid with Obstacles
+###  Grid with Obstacles
 
 ![Grid](images/grid.png)
 
-### 🟢 Path Found
+###  Path Found
 
 ![Path](images/path.png)
 
-### 🚗 Final Movement
+###  Final Movement
 
 ![Final](images/final.png)
 
 ---
 
-🧠 How It Works
+ How It Works
 1️⃣ Environment Creation
 A grid is generated with random obstacles.
 
@@ -143,15 +143,15 @@ Debugging and integrating multiple modules
 
 
 **🌍 Real-World Applications**
-🚗 Self-driving cars
+- Self-driving cars
 
-🤖 Delivery robots
+- Delivery robots
 
-📦 Warehouse automation systems
+- Warehouse automation systems
 
-🚁 Drone navigation
+- Drone navigation
 
-🏭 Industrial robotics
+- Industrial robotics
 
 
 
@@ -159,7 +159,7 @@ Debugging and integrating multiple modules
 
 
 
-**🔮 Future Improvements**
+** Future Improvements**
 Add robot rotation based on movement direction
 
 Add reset and restart functionality
@@ -174,5 +174,5 @@ Multi-agent navigation system
 
 
 
-## 👨‍💻 Author
+##  Author
 **Sakshi Ramakabal Maurya**     B.Tech in Information Technology at K.j. Somaiya institute of technology
